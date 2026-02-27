@@ -1,0 +1,247 @@
+﻿namespace Novadeci
+{
+    partial class FrmPassengerTicket
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmPassengerTicket));
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.lblTicket = new System.Windows.Forms.Label();
+            this.lbl2Address = new System.Windows.Forms.Label();
+            this.lbl1From = new System.Windows.Forms.Label();
+            this.lbl1TO = new System.Windows.Forms.Label();
+            this.lblNumPassenger = new System.Windows.Forms.Label();
+            this.lbl1Total = new System.Windows.Forms.Label();
+            this.lbl1AmountPaid = new System.Windows.Forms.Label();
+            this.lblChange = new System.Windows.Forms.Label();
+            this.lblOriginTicket = new System.Windows.Forms.Label();
+            this.lblDestinationTicket = new System.Windows.Forms.Label();
+            this.lblQuantityTicket = new System.Windows.Forms.Label();
+            this.lblTotalTicket = new System.Windows.Forms.Label();
+            this.lblAmountPaidTicket = new System.Windows.Forms.Label();
+            this.lblChangeTicket = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(70, 25);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(320, 88);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 2;
+            this.pictureBox1.TabStop = false;
+            // 
+            // lblTicket
+            // 
+            this.lblTicket.AutoSize = true;
+            this.lblTicket.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTicket.Location = new System.Drawing.Point(158, 144);
+            this.lblTicket.Name = "lblTicket";
+            this.lblTicket.Size = new System.Drawing.Size(148, 19);
+            this.lblTicket.TabIndex = 4;
+            this.lblTicket.Text = "TICKET (PASSENGER)";
+            // 
+            // lbl2Address
+            // 
+            this.lbl2Address.AutoSize = true;
+            this.lbl2Address.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl2Address.Location = new System.Drawing.Point(96, 163);
+            this.lbl2Address.Name = "lbl2Address";
+            this.lbl2Address.Size = new System.Drawing.Size(270, 38);
+            this.lbl2Address.TabIndex = 5;
+            this.lbl2Address.Text = "831 epifanio de los Santos Ave. Diliman.\r\nQuezon City. 1103 Metro Manila";
+            // 
+            // lbl1From
+            // 
+            this.lbl1From.AutoSize = true;
+            this.lbl1From.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl1From.Location = new System.Drawing.Point(82, 233);
+            this.lbl1From.Name = "lbl1From";
+            this.lbl1From.Size = new System.Drawing.Size(54, 19);
+            this.lbl1From.TabIndex = 15;
+            this.lbl1From.Text = "FROM:";
+            // 
+            // lbl1TO
+            // 
+            this.lbl1TO.AutoSize = true;
+            this.lbl1TO.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl1TO.Location = new System.Drawing.Point(82, 278);
+            this.lbl1TO.Name = "lbl1TO";
+            this.lbl1TO.Size = new System.Drawing.Size(32, 19);
+            this.lbl1TO.TabIndex = 17;
+            this.lbl1TO.Text = "TO:";
+            // 
+            // lblNumPassenger
+            // 
+            this.lblNumPassenger.AutoSize = true;
+            this.lblNumPassenger.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNumPassenger.Location = new System.Drawing.Point(82, 318);
+            this.lblNumPassenger.Name = "lblNumPassenger";
+            this.lblNumPassenger.Size = new System.Drawing.Size(135, 19);
+            this.lblNumPassenger.TabIndex = 19;
+            this.lblNumPassenger.Text = "# OF PASSENGERS:";
+            // 
+            // lbl1Total
+            // 
+            this.lbl1Total.AutoSize = true;
+            this.lbl1Total.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl1Total.Location = new System.Drawing.Point(82, 360);
+            this.lbl1Total.Name = "lbl1Total";
+            this.lbl1Total.Size = new System.Drawing.Size(56, 19);
+            this.lbl1Total.TabIndex = 21;
+            this.lbl1Total.Text = "TOTAL:";
+            // 
+            // lbl1AmountPaid
+            // 
+            this.lbl1AmountPaid.AutoSize = true;
+            this.lbl1AmountPaid.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl1AmountPaid.Location = new System.Drawing.Point(82, 402);
+            this.lbl1AmountPaid.Name = "lbl1AmountPaid";
+            this.lbl1AmountPaid.Size = new System.Drawing.Size(113, 19);
+            this.lbl1AmountPaid.TabIndex = 23;
+            this.lbl1AmountPaid.Text = "AMOUNT PAID:";
+            // 
+            // lblChange
+            // 
+            this.lblChange.AutoSize = true;
+            this.lblChange.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblChange.Location = new System.Drawing.Point(82, 439);
+            this.lblChange.Name = "lblChange";
+            this.lblChange.Size = new System.Drawing.Size(70, 19);
+            this.lblChange.TabIndex = 25;
+            this.lblChange.Text = "CHANGE:";
+            // 
+            // lblOriginTicket
+            // 
+            this.lblOriginTicket.AutoSize = true;
+            this.lblOriginTicket.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblOriginTicket.Location = new System.Drawing.Point(289, 233);
+            this.lblOriginTicket.Name = "lblOriginTicket";
+            this.lblOriginTicket.Size = new System.Drawing.Size(57, 19);
+            this.lblOriginTicket.TabIndex = 26;
+            this.lblOriginTicket.Text = "ORIGIN";
+            // 
+            // lblDestinationTicket
+            // 
+            this.lblDestinationTicket.AutoSize = true;
+            this.lblDestinationTicket.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDestinationTicket.Location = new System.Drawing.Point(289, 278);
+            this.lblDestinationTicket.Name = "lblDestinationTicket";
+            this.lblDestinationTicket.Size = new System.Drawing.Size(97, 19);
+            this.lblDestinationTicket.TabIndex = 27;
+            this.lblDestinationTicket.Text = "DESTINATION";
+            // 
+            // lblQuantityTicket
+            // 
+            this.lblQuantityTicket.AutoSize = true;
+            this.lblQuantityTicket.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblQuantityTicket.Location = new System.Drawing.Point(289, 318);
+            this.lblQuantityTicket.Name = "lblQuantityTicket";
+            this.lblQuantityTicket.Size = new System.Drawing.Size(77, 19);
+            this.lblQuantityTicket.TabIndex = 28;
+            this.lblQuantityTicket.Text = "QUANTITY";
+            // 
+            // lblTotalTicket
+            // 
+            this.lblTotalTicket.AutoSize = true;
+            this.lblTotalTicket.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotalTicket.Location = new System.Drawing.Point(289, 360);
+            this.lblTotalTicket.Name = "lblTotalTicket";
+            this.lblTotalTicket.Size = new System.Drawing.Size(51, 19);
+            this.lblTotalTicket.TabIndex = 29;
+            this.lblTotalTicket.Text = "TOTAL";
+            // 
+            // lblAmountPaidTicket
+            // 
+            this.lblAmountPaidTicket.AutoSize = true;
+            this.lblAmountPaidTicket.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAmountPaidTicket.Location = new System.Drawing.Point(289, 402);
+            this.lblAmountPaidTicket.Name = "lblAmountPaidTicket";
+            this.lblAmountPaidTicket.Size = new System.Drawing.Size(104, 19);
+            this.lblAmountPaidTicket.TabIndex = 30;
+            this.lblAmountPaidTicket.Text = "AMOUNT PAID";
+            // 
+            // lblChangeTicket
+            // 
+            this.lblChangeTicket.AutoSize = true;
+            this.lblChangeTicket.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblChangeTicket.Location = new System.Drawing.Point(289, 439);
+            this.lblChangeTicket.Name = "lblChangeTicket";
+            this.lblChangeTicket.Size = new System.Drawing.Size(65, 19);
+            this.lblChangeTicket.TabIndex = 31;
+            this.lblChangeTicket.Text = "CHANGE";
+            // 
+            // FrmPassengerTicket
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(465, 531);
+            this.Controls.Add(this.lblChangeTicket);
+            this.Controls.Add(this.lblAmountPaidTicket);
+            this.Controls.Add(this.lblTotalTicket);
+            this.Controls.Add(this.lblQuantityTicket);
+            this.Controls.Add(this.lblDestinationTicket);
+            this.Controls.Add(this.lblOriginTicket);
+            this.Controls.Add(this.lblChange);
+            this.Controls.Add(this.lbl1AmountPaid);
+            this.Controls.Add(this.lbl1Total);
+            this.Controls.Add(this.lblNumPassenger);
+            this.Controls.Add(this.lbl1TO);
+            this.Controls.Add(this.lbl1From);
+            this.Controls.Add(this.lbl2Address);
+            this.Controls.Add(this.lblTicket);
+            this.Controls.Add(this.pictureBox1);
+            this.Name = "FrmPassengerTicket";
+            this.Text = "NOVADECI Passenger Ticket";
+            this.Load += new System.EventHandler(this.FrmPassengerTicket_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Label lblTicket;
+        private System.Windows.Forms.Label lbl2Address;
+        private System.Windows.Forms.Label lbl1From;
+        private System.Windows.Forms.Label lbl1TO;
+        private System.Windows.Forms.Label lblNumPassenger;
+        private System.Windows.Forms.Label lbl1Total;
+        private System.Windows.Forms.Label lbl1AmountPaid;
+        private System.Windows.Forms.Label lblChange;
+        private System.Windows.Forms.Label lblOriginTicket;
+        private System.Windows.Forms.Label lblDestinationTicket;
+        private System.Windows.Forms.Label lblQuantityTicket;
+        private System.Windows.Forms.Label lblTotalTicket;
+        private System.Windows.Forms.Label lblAmountPaidTicket;
+        private System.Windows.Forms.Label lblChangeTicket;
+    }
+}

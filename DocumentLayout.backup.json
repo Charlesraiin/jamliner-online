@@ -1,0 +1,81 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Novadeci\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|e:\\novadeci\\novadeci\\frmpassengerticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|solutionrelative:novadeci\\frmpassengerticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|E:\\Novadeci\\novadeci\\frmpassengerticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|solutionrelative:novadeci\\frmpassengerticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|E:\\Novadeci\\novadeci\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|solutionrelative:novadeci\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|E:\\Novadeci\\novadeci\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39D4A76C-4150-4371-8404-E66A5E32698A}|Novadeci\\Novadeci.csproj|solutionrelative:novadeci\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Novadeci\\Novadeci\\Form1.cs",
+              "RelativeDocumentMoniker": "Novadeci\\Form1.cs",
+              "ToolTip": "E:\\Novadeci\\Novadeci\\Form1.cs",
+              "RelativeToolTip": "Novadeci\\Form1.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAADwv9AAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T04:55:53.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmPassengerTicket.cs",
+              "DocumentMoniker": "E:\\Novadeci\\Novadeci\\FrmPassengerTicket.cs",
+              "RelativeDocumentMoniker": "Novadeci\\FrmPassengerTicket.cs",
+              "ToolTip": "E:\\Novadeci\\Novadeci\\FrmPassengerTicket.cs",
+              "RelativeToolTip": "Novadeci\\FrmPassengerTicket.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T05:31:47.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPassengerTicket.cs [Design]",
+              "DocumentMoniker": "E:\\Novadeci\\Novadeci\\FrmPassengerTicket.cs",
+              "RelativeDocumentMoniker": "Novadeci\\FrmPassengerTicket.cs",
+              "ToolTip": "C:\\Users\\John\\source\\repos\\Novadeci\\Novadeci\\FrmPassengerTicket.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T05:11:45.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\Novadeci\\Novadeci\\Form1.cs",
+              "RelativeDocumentMoniker": "Novadeci\\Form1.cs",
+              "ToolTip": "C:\\Users\\John\\source\\repos\\Novadeci\\Novadeci\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-16T04:52:43.309Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

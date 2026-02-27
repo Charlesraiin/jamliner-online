@@ -1,0 +1,252 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Reflection.Emit;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+
+namespace Novadeci
+{
+    public partial class FrmTicketingSystem : Form
+    {
+        string textboxnumber = "";
+        public FrmTicketingSystem()
+        {
+            InitializeComponent();
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label8_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void numUDQuantity_ValueChanged(object sender, EventArgs e)
+        {
+            
+                String origin, destination, passenger_type;
+                double passenger_type_fare, fare;
+                double total_kilometers2;
+                int quantity2;
+
+                origin = cboOrig.Text;
+                destination = cboDestination.Text;
+                passenger_type = cboPassengerType.Text;
+
+                if ((origin == "NOVALICHES") && (destination == "CAYBIGA"))
+                {
+                    total_kilometers2 = 1;
+                }
+                else if ((origin == "NOVALICHES") && (destination == "VGC"))
+                {
+                    total_kilometers2 = 2;
+                }
+                else if ((origin == "NOVALICHES") && (destination == "MAYSAN"))
+                {
+
+                    total_kilometers2 = 5.7;
+                }
+                else if ((origin == "MALINTA") && (destination == "NOVALICHES"))
+                {
+                    total_kilometers2 = 8;
+                }
+                else if ((origin == "MALINTA") && (destination == "MAYSAN"))
+                {
+                    total_kilometers2 = 1;
+                }
+                else if ((origin == "MALINTA") && (destination == "VGC"))
+                {
+                    total_kilometers2 = 1;
+                }
+                else if ((origin == "MALINTA") && (destination == "CAYBAGA"))
+                {
+                    total_kilometers2 = 6.7;
+                }
+                else
+                {
+                    total_kilometers2 = 8;
+                }
+
+                if (numUDQuantity.Value > 0)
+                {
+                    quantity2 = Convert.ToInt32(Math.Round(numUDQuantity.Value, 0));
+                    if (passenger_type == "REGULAR")
+                    {
+                        passenger_type_fare = 15.00;
+
+                        fare = 2 * total_kilometers2;
+                        fare = fare + passenger_type_fare;
+                        fare = quantity2 * fare;
+                        fare = Convert.ToInt32(Math.Round(fare, 0));
+                        lblTotalToPay.Text = fare.ToString();
+
+                    }
+                    else if ((passenger_type == "STUDENT") || (passenger_type == "PWD") || (passenger_type == "SENIOR"))
+                    {
+                        passenger_type_fare = 13.00;
+
+                        fare = 1.5 * total_kilometers2;
+                        fare = fare + passenger_type_fare;
+                        fare = quantity2 * fare;
+                        fare = Convert.ToInt32(Math.Round(fare, 0));
+                        lblTotalToPay.Text = fare.ToString();
+                    }
+                    else
+                    {
+                        MessageBox.Show("Please select a passenger type.");
+                    }
+                }
+        }
+
+        private void btnNum7_Click(object sender, EventArgs e)
+        {
+            string number7 = "7";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number7;
+        }
+
+        private void btnNum8_Click(object sender, EventArgs e)
+        {
+            string number8 = "8";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number8;
+        }
+
+        private void btnNum9_Click(object sender, EventArgs e)
+        {
+            string number9 = "9";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number9;
+        }
+
+        private void btnNum4_Click(object sender, EventArgs e)
+        {
+            string number4 = "4";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number4;
+        }
+
+        private void btnNum5_Click(object sender, EventArgs e)
+        {
+            string number5 = "5";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number5;
+        }
+
+        private void btnNum6_Click(object sender, EventArgs e)
+        {
+            string number6 = "6";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number6;
+        }
+
+        private void btnNum1_Click(object sender, EventArgs e)
+        {
+            string number1= "1";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number1;
+        }
+
+        private void btnNum2_Click(object sender, EventArgs e)
+        {
+            string number2 = "2";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number2;
+        }
+
+        private void btnNum3_Click(object sender, EventArgs e)
+        {
+            string number3 = "3";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number3;
+        }
+
+        private void btnNum0_Click(object sender, EventArgs e)
+        {
+            string number0 = "0";
+            textboxnumber = txtAmountPaid.Text;
+            txtAmountPaid.Text = textboxnumber + number0;
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            cboOrig.Text = "";
+            cboDestination.Text = "";
+            cboPassengerType.Text = "";
+            numUDQuantity.Value = 0;
+            lblTotalToPay.Text = "TOTAL TO PAY";
+            txtAmountPaid.Text = "";
+        }
+
+        private void btnPrint_Click(object sender, EventArgs e)
+        {
+            string origin = cboOrig.Text;
+            string destination = cboDestination.Text;
+            string quantity = numUDQuantity.Value.ToString();
+            int total = int.Parse(lblTotalToPay.Text);
+            int amountPaid = int.Parse(txtAmountPaid.Text);
+            int change = amountPaid - total;
+
+            if (amountPaid > total)
+            {
+                FrmPassengerTicket f2 = new FrmPassengerTicket();
+                f2.Origin = origin;
+                f2.Destination = destination;
+                f2.Quantity = quantity;
+                f2.Total = total.ToString();
+                f2.AmountPaid = amountPaid.ToString();
+                f2.Change = change.ToString();
+
+                f2.Show();
+            }
+            else
+            {
+                MessageBox.Show("Suffecient Amount");
+            }
+        }
+
+        private void listView1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FrmTicketingSystem_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ADD_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void UPDATE_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void SAVE_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void CANCEL_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void DELETE_Click(object sender, EventArgs e)
+        {
+
+        }
+    }
+}
